@@ -1,0 +1,36 @@
+:root {
+  --bg-primary: #111425;
+  --bg-secondary: #1a1a2e;
+  --panel-top: #242941;
+  --panel-bottom: #1b1f34;
+  --border: #3b4160;
+  --border-soft: #2b3049;
+  --text-primary: #e8edff;
+  --text-secondary: #bcc2d8;
+  --accent: #ff6b35;
+  --accent-glow: rgba(255, 107, 53, 0.35);
+  --status-green: #37d067;
+  --status-blue: #6eb8ff;
+  --shadow: rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 15% 10%, #242946 0%, rgba(36, 41, 70, 0) 38%),
+    radial-gradient(circle at 85% 0%, #202742 0%, rgba(32, 39, 66, 0) 32%),
+    linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}

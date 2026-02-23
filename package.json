@@ -1,0 +1,33 @@
+{
+  "name": "industrial-robot-simulator",
+  "version": "1.0.0",
+  "description": "Browser-based 3D robot arm simulator with industrial control panel UI",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Versatly/robot-simulator.git"
+  },
+  "keywords": [
+    "threejs",
+    "vite",
+    "robotics",
+    "simulator"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Versatly/robot-simulator/issues"
+  },
+  "homepage": "https://github.com/Versatly/robot-simulator#readme",
+  "dependencies": {
+    "three": "^0.183.1"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
