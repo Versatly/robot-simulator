@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Simulator</title>
+    
+  <script type="module" crossorigin src="/assets/index-5edf74a2.js"></script>
+  <link rel="stylesheet" href="/assets/index-bf5b482d.css">
+</head>
+<body>
+    <div id="app">
+        <header class="main-header">
+            <h1>AEROSPACE ROBOTICS COMMAND</h1>
+            <div class="status-bar" id="status-bar">
+                <span>STATUS: STANDBY</span>
+                <span>MODE: MANUAL</span>
+                <span>TIME: 0.00s</span>
+            </div>
+        </header>
+
+        <div class="main-container">
+            <div class="left-panel">
+                <div class="panel metrics-panel" id="metrics-panel">
+                    <div class="panel-header">JOINT VELOCITY</div>
+                    <div id="joint-metrics"></div>
+                </div>
+                <div class="panel graph-panel" id="graph-panel">
+                    <div class="panel-header">GRIPPER FORCE-FEEDBACK</div>
+                    <canvas id="force-graph"></canvas>
+                </div>
+                 <div class="panel task-queue-panel" id="task-queue-panel">
+                    <div class="panel-header">TASK QUEUE</div>
+                    <ul id="task-queue"></ul>
+                </div>
+            </div>
+
+            <div class="center-panel">
+                <div class="panel scene-panel" id="scene-panel">
+                    <div class="panel-header">PRIMARY VIEW</div>
+                    <div id="scene-container"></div>
+                </div>
+                 <div class="panel timeline-panel" id="timeline-panel">
+                     <div class="panel-header">EVENT TIMELINE</div>
+                     <div id="timeline"></div>
+                 </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="panel controls-panel">
+                    <div class="panel-header">MANUAL CONTROL</div>
+                    <div id="sliders"></div>
+                    <div class="main-controls">
+                        <button id="auto-demo">AUTO DEMO</button>
+                        <button id="play-pause">PLAY</button>
+                        <button id="reset">RESET</button>
+                    </div>
+                </div>
+                <div class="panel gauges-panel" id="gauges-panel">
+                    <div class="panel-header">JOINT ANGLES</div>
+                    <div id="gauges"></div>
+                </div>
+                <div class="panel log-panel">
+                    <div class="panel-header">SYSTEM LOG</div>
+                    <ul id="logger"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
